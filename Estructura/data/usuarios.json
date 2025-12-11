@@ -1,0 +1,12 @@
+[
+  {
+    "nombre": "santiago",
+    "identificacion": "1034918291",
+    "email": "santi@gmail.com",
+    "fecha_registro": "2025-12-04T21:13:11.771983",
+    "tipo": "Estudiante",
+    "historial_prestamos": [],
+    "carrera": "ingenieria",
+    "semestre": "5"
+  }
+]
